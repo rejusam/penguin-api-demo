@@ -1,0 +1,6 @@
+# Everything the app needs, plus the tools for testing it.
+# The Docker image installs only requirements.txt, so these stay out of it.
+-r requirements.txt
+httpx==0.28.1
+pytest==9.1.1
+requests==2.34.2

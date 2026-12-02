@@ -1,0 +1,8 @@
+# Made by train.py; CI makes its own, so it is never committed
+model.joblib
+
+# Secrets live here, never in Git
+.env
+
+__pycache__/
+.pytest_cache/
