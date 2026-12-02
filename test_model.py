@@ -40,7 +40,7 @@ def test_model_is_accurate_enough():
     X = penguins[["culmen_length_mm", "culmen_depth_mm", "flipper_length_mm", "body_mass_g"]]
     y = penguins["species"]
     accuracy = model.score(X, y)
-    assert accuracy >= 1.90
+    assert accuracy >= 0.90
 
 
 def test_health_says_ok(monkeypatch):
